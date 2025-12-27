@@ -1,0 +1,52 @@
+# Configuration files with sensitive credentials
+config.php
+
+# Composer dependencies
+vendor/
+composer.lock
+
+# Log files
+*.log
+*_log.txt
+email_log.txt
+sms_log.txt
+
+# Data storage files (JSON databases with PII)
+complaint_storage.json
+otp_storage.json
+force_close_requests.json
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.bak
+*.backup
+
+# Operating System files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+
+# PHP specific
+*.php~
+*.phps
+
+# Node modules (if any)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
