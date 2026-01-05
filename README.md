@@ -6,6 +6,29 @@ A secure, full-stack complaint management system that enables guests to raise an
 
 ---
 
+## Quick Start (After Cloning)
+
+```bash
+# 1. Install dependencies
+composer install
+
+# 2. Run setup script to create required data files
+php setup.php
+
+# 3. Configure your settings
+cp config.sample.php config.php
+# Edit config.php with your SMTP credentials and email addresses
+
+# 4. Start your local server
+php -S localhost:8000
+
+# 5. Access the system
+# - Guest complaint form: http://localhost:8000/complaint_public.php?room=A-101
+# - Admin dashboard: http://localhost:8000/admin_complaint_list.php
+```
+
+---
+
 ## Project Overview
 
 This complaint management system was designed and implemented for **IIITH's campus guesthouse** to replace manual complaint handling processes. The solution addresses the need for:
@@ -28,7 +51,7 @@ Campus guests (visitors, conference attendees, prospective students) needed a st
 - Responsive mobile-first design for on-the-go reporting
 
 ### **Structured Complaint Processing**
-- **Predefined Categories:** Electrical, Plumbing, Cleanliness, Facilities, Safety, Staff
+- **Predefined Categories:** Electrical, Plumbing, Cleanliness, Facilities, Food, Staff
 - **Dual Contact Validation:** 10-digit phone number (regex validated) + email with format checking
 - **Required Fields:** Guest name, at least one contact method, category, description (max 500 chars)
 - **POST-Redirect-GET Pattern:** Prevents duplicate submissions via browser back button

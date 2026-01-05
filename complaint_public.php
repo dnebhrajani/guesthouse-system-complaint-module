@@ -88,7 +88,7 @@ if ($token === '') {
     <option value="PLUMBING">Plumbing</option>
     <option value="CLEANLINESS">Cleanliness / Housekeeping</option>
     <option value="FACILITIES">Facilities / Appliances</option>
-    <option value="SAFETY">Safety</option>
+    <option value="FOOD">Food</option>
     <option value="STAFF">Staff</option>
     </select>
 

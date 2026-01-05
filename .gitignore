@@ -12,6 +12,7 @@ email_log.txt
 sms_log.txt
 
 # Data storage files (JSON databases with PII)
+# Note: Empty versions are committed, but changes with actual data are ignored
 complaint_storage.json
 otp_storage.json
 force_close_requests.json
