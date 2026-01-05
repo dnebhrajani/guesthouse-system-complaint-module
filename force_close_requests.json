@@ -1,0 +1,21 @@
+[
+    {
+        "token": "aaa2edba6f558c022b358536afda47d3",
+        "complaint_id": "1",
+        "requested_at": "2026-01-05T12:54:13+05:30",
+        "status": "PENDING",
+        "complaint_details": {
+            "id": 1,
+            "public_token": "417103ED741B41DB03B29AC3F240C2C3",
+            "guest_name": "Demo Guest",
+            "phone": "1234567890",
+            "email": "demo@example.com",
+            "room_no": "A-101",
+            "category": "CLEANLINESS",
+            "description": "Demo complaint about housekeeping.",
+            "status": "IN_PROGRESS",
+            "created_at": "2026-01-05T11:54:12+05:30",
+            "updated_at": "2026-01-05T12:54:12+05:30"
+        }
+    }
+]

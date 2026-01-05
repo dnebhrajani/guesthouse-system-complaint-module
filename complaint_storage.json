@@ -1,0 +1,28 @@
+[
+    {
+        "id": 1,
+        "public_token": "417103ED741B41DB03B29AC3F240C2C3",
+        "guest_name": "Demo Guest",
+        "phone": "1234567890",
+        "email": "demo@example.com",
+        "room_no": "A-101",
+        "category": "CLEANLINESS",
+        "description": "Demo complaint about housekeeping.",
+        "status": "IN_PROGRESS",
+        "created_at": "2026-01-05T11:54:12+05:30",
+        "updated_at": "2026-01-05T12:54:12+05:30"
+    },
+    {
+        "id": 2,
+        "public_token": "417103ED741B41DB03B29AC3F240C2C3",
+        "guest_name": "Another Guest",
+        "phone": "5551234567",
+        "email": "",
+        "room_no": "B-202",
+        "category": "FACILITIES",
+        "description": "Demo complaint about AC not working.",
+        "status": "IN_PROGRESS",
+        "created_at": "2026-01-05T10:54:12+05:30",
+        "updated_at": "2026-01-05T12:24:12+05:30"
+    }
+]
